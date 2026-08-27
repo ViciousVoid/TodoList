@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Document</title>
+
+  <style> 
+   .js-toprow{
+      display: grid;
+      grid-template-columns: 200px 150px 100px 150px;
+      column-gap: 10px;
+      margin-bottom: 10px;
+      align-items: stretch;
+      
+    }
+    .js-html{
+      display: grid;
+      grid-template-columns: 200px 150px 100px;
+      margin-bottom: 5px;
+      column-gap: 10px;
+      align-items: center;
+      
+      
+    }
+
+    .name-input, 
+    .duedate-input{
+     padding: 6px;
+     font-size: 15px;
+    }
+
+    .add-button{
+     padding: 6px;
+     font-size: 15px;
+     color: white;
+     background-color: green;
+     border: none;
+     cursor: pointer;
+    }
+
+    .remove-button{
+     padding: 6px;
+     font-size: 15px;
+     color: white;
+     background-color: rgb(149, 3, 3);
+     border: none;
+     cursor: pointer;
+    }
+
+    .delete-button{
+     padding: 6px;
+     font-size: 15px;
+     color: white;
+     background-color: rgb(149, 3, 3);
+     border: none;
+     cursor: pointer;
+    }
+
+    .namevalue,
+    .duedatevalue{
+      
+      font-size: 15px;
+      padding: 6px;
+    }
+
+
+
+  </style>
+</head>
+
+
+<body>
+  
+  <p style="
+    font-size: 20px;
+    font-weight: 500;
+    font-family: Arial;
+    margin-bottom: 12px;">Todo List Practice</p>
+
+
+<div class="js-toprow">
+    <input class="input-1 name-input" type="search" placeholder="Todo name"
+      onkeydown="if(event.key === 'Enter') {
+        putValue();
+      }">
+   
+
+
+      
+      <input type="date" class="dateselector duedate-input">
+     
+      <button class="add-button">Add</button>
+   
+      <button class="remove-button">Remove</button>
+     
+
+  </div>
+
+  <div class="js-todo-list"></div>
+
+  <script src="script/todolist copy.js"></script>
+</body>
+</html>
